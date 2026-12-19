@@ -2,7 +2,7 @@
 
 <!-- [![Portfolio](https://img.shields.io/badge/Portfolio-000?style=flat)](YOUR_URL) -->
 
-I'm a 3r and final year Computer Science student at UNSW building full-stack web apps.
+I'm a 3rd and final year Computer Science student at UNSW building full-stack web apps.
 
 ## 🛠️ Tech Stack
 ![JavaScript](https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
