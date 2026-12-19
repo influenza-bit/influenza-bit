@@ -1,1 +1,15 @@
-# inlfuenza-bit
+# Hi, I'm Unaiza 👋
+
+<!-- [![Portfolio](https://img.shields.io/badge/Portfolio-000?style=flat)](YOUR_URL) -->
+
+I'm a 3r and final year Computer Science student at UNSW building full-stack web apps.
+
+## 🛠️ Tech Stack
+![JavaScript](https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/react-20232a?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+## 🚀 What I've been building
+- **Job Application Tracker**: A full-stack application for tracking job applications, with authentication, an interactive dashboard, analytics and a calendar.
+- **Jira Spreadsheets**: A Jira-integrated spreadsheet app built with React and Handsontable as part of a client-facing UNSW capstone. I worked on the Sprint Capacity Planning template, connecting live sprint data to capacity and utilisation calculations.
+- **AirBRB**: A responsive Airbnb-inspired frontend featuring property listings, search and booking interfaces. 
